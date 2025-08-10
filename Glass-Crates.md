@@ -23,7 +23,7 @@ Glass crates can have _**any wood crate**_ with 6 glass panes of the same color,
 
 ![All glass crate recipes](https://github.com/user-attachments/assets/68e97031-7a31-4b74-a4d3-0b382fa057e3)
 
-Glass crates can also be redyed by just combining any glass crate and a dye of your choice in the crafting table.
+Glass crates _**can be redyed**_, or have universal dyeing, by just combining any glass crate and a dye of your choice in the crafting table.
 
 ## Features
 Glass crates all also include the standard 27-slot inventory, upgradeability, and directional textures but display the item placed in the top left, or the first slot, of the inventory as if it is inside the crate. Simply add any item to that slot in the crate's inventory and watch it spin.
