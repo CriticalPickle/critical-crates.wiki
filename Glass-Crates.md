@@ -9,13 +9,14 @@ There are currently 17 glass crates available to craft and use in this mod:
 7. Red Stained
 8. Orange Stained
 9. Yellow Stained
-10. Green Stained
-11. Cyan Stained
-12. Light Blue Stained
-13. Blue Stained
-14. Purple Stained
-15. Magenta Stained
-16. Pink Stained
+10 Lime Stained
+11. Green Stained
+12. Cyan Stained
+13. Light Blue Stained
+14. Blue Stained
+15. Purple Stained
+16. Magenta Stained
+17. Pink Stained
 
 ## Recipes
 Glass crates can have _**any wood crate**_ with 6 glass panes of the same color, in no particular order, to craft the recipes below:
