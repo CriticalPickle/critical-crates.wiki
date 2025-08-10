@@ -1,0 +1,31 @@
+## Number of Variations
+There are currently 17 glass crates available to craft and use in this mod:
+1. Clear (Normal Glass)
+2. White Stained
+3. Light Gray Stained
+4. Gray Stained
+5. Black Stained
+6. Brown Stained
+7. Red Stained
+8. Orange Stained
+9. Yellow Stained
+10. Green Stained
+11. Cyan Stained
+12. Light Blue Stained
+13. Blue Stained
+14. Purple Stained
+15. Magenta Stained
+16. Pink Stained
+
+## Recipes
+Glass crates can have _**any wood crate**_ with 6 glass panes of the same color, in no particular order, to craft the recipes below:
+
+![All glass crate recipes](https://github.com/user-attachments/assets/68e97031-7a31-4b74-a4d3-0b382fa057e3)
+
+Glass crates can also be redyed by just combining any glass crate and a dye of your choice in the crafting table.
+
+## Features
+Glass crates all also include the standard 27-slot inventory, upgradeability, and directional textures but display the item placed in the top left, or the first slot, of the inventory as if it is inside the crate. Simply add any item to that slot in the crate's inventory and watch it spin.
+
+<img width="566" height="378" alt="glass crate with oak crate inside" src="https://github.com/user-attachments/assets/d83d4b9a-62b9-4142-a0dd-e12e7dda8284" />
+
