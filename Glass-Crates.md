@@ -9,7 +9,7 @@ There are currently 17 glass crates available to craft and use in this mod:
 7. Red Stained
 8. Orange Stained
 9. Yellow Stained
-10 Lime Stained
+10. Lime Stained
 11. Green Stained
 12. Cyan Stained
 13. Light Blue Stained
