@@ -1,3 +1,3 @@
 Welcome to the Critical Crates mod wiki!
 
-(This is a work in progress and will be available soon)
+(This is still a work in progress and new pages will be available very soon)
