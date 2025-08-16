@@ -25,7 +25,7 @@ Glass crates can have _**any wood crate**_ with 6 glass panes of the same color,
 
 Glass crates _**can be redyed**_, or have universal dyeing, by just combining any glass crate and a dye of your choice in the crafting table.
 
-_**NOTE: There is a current issue with how this mod functions in correlation to the recipe book. The normal shift + click in the recipe book will not move your crate into the recipe on the table, but it still works manually. Sorry for the inconvenience, I am trying to find a workaround ASAP.**_
+_**NOTE: As of the current moment, upgraded crates do not transfer upgrades when used as part of these recipes. Sorry for the inconvenience.**_
 
 ## Features
 Glass crates all also include the standard 27-slot inventory, upgradeability, and directional textures but display the item placed in the top left, or the first slot, of the inventory as if it is inside the crate. Simply add any item to that slot in the crate's inventory and watch it spin.
