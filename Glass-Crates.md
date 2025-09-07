@@ -21,7 +21,7 @@ There are currently 17 glass crates available to craft and use in this mod:
 ## Obtaining (For v0.1.3+)
 Glass crates can be obtained by right clicking _**any wood crate**_ with a glass block of any color. Glass crates can also be changed in color if "glassChangeGlassCrate = true" in the config and a player right clicks a glass crate with a different color of glass.
 
-_**Note:**_ Currently, any changing of crates drops all the items instead of seamlessly transferring the inventory. I am looking into a fix. Additionally, I am looking into the storage of glass blocks, as I realize this method makes it so you can't store glass blocks in a crate.
+_**Note:**_ I am looking into the storage of glass blocks, as I realize this method makes it so you can't store glass blocks in a crate if you are holding them and didn't want to make a glass crate.
 
 ## Features
 Glass crates all also include the standard 27-slot inventory, upgradeability, and directional textures but display the item placed in the top left, or the first slot, of the inventory as if it is inside the crate. Simply add any item to that slot in the crate's inventory and watch it spin.
