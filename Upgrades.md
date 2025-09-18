@@ -39,7 +39,7 @@ Lamp Simulator
 
 - Allows the crate to light up or be turned off, similar to a copper bulb 
 - Any redstone signal will turn on the lamp and another signal will turn it off 
-- A redstone signal is emitted when the crate is emitting light as with copper bulbs
+- A redstone comparator signal is emitted when the crate is emitting light as with copper bulbs
 - The lamp simulator is currently the only way for a crate to emit a comparator signal 
 
 
