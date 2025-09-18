@@ -1,8 +1,8 @@
-Welcome to the Critical Crates mod wiki!
+Welcome to the Critical Crates mod wiki! This is the official spot for all information about your new storage solution.
+
+_Please note that this wiki will only reflect the latest mod version, unless otherwise noted._
 
 Current Pages:
 * [Wood Crates](https://github.com/CriticalPickle/critical-crates/wiki/Wood-Crates)
 * [Glass Crates](https://github.com/CriticalPickle/critical-crates/wiki/Glass-Crates)
 * [Upgrades](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)
-
-(This is still a work in progress, meaning some pages may not be completely accurate or up to date)
