@@ -31,7 +31,7 @@ After those are crafted, each recipe is as follows:
 
 ## Features
 Obsidian Reinforcement
-- Protects crate from explosions.
+- Protects crate from explosions (yes this includes creepers)
 
 --
 
