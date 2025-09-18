@@ -31,7 +31,7 @@ After those are crafted, each recipe is as follows:
 
 ## Features
 Obsidian Reinforcement
-- Protects crate from explosions (this includes creepers)
+- The crate is no longer destroyed by explosions (this includes creepers)
 
 --
 
@@ -46,5 +46,6 @@ Lamp Simulator
 --
 
 Fireproofing
-- Prevents crates from burning up due to fire
-- Makes the item for the crate completely lava proof
+- The crate cannot be consumed, or destroyed, by fire
+- Fire will no longer spread onto this crate
+- The item for this crate cannot be burned, or destroyed, in lava
