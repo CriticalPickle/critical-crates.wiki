@@ -21,7 +21,7 @@ There are currently 17 glass crates available to craft and use in this mod:
 ## Obtaining
 Glass crates can be obtained by right clicking _**any wood crate**_ with a glass block of any color. Glass crates can also be changed in color if "glassChangeGlassCrate = true" in the config and a player right clicks a glass crate with a different color of glass.
 
-Universal dying is also a feature starting in v0.1.4. Simply right click any glass crate with _**any dye**_ that is different from the current color!
+Universal dying is also a feature. Simply right click any glass crate with _**any dye**_ that is different from the current color!
 
 _**Note:**_ I am looking into the storage of glass blocks, as I realize this method makes it so you can't store glass blocks in a crate if you are holding them and didn't want to make a glass crate.
 
