@@ -11,7 +11,7 @@ Each recipe requires the pliers item to be crafted. However, the pliers recipe i
 
 ***
 
-After those are crafted, each recipe is as follows:
+After those are crafted, each shapeless recipe is as follows:
 
 **Obsidian Reinforcement**:
 
