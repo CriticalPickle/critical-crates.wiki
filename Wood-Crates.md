@@ -18,7 +18,7 @@ Each one has a very cheap and simple crafting recipe designed for early game:
 ![Looping gif of all wood crate recipes](https://github.com/user-attachments/assets/6c82c6a4-c4ea-4444-ba97-e39409546b88)
 
 ## Features
-Wood crates all include the standard 27-slot inventory, upgradeability, and directional textures but come with the downside of being able to be consumed by flames burning all your items along with it. This is due to their early game easy obtainability. However, you can still use a wood crate and protect your items using one to two methods.
+Wood crates all include the standard 27-slot inventory, upgradeability, and directional textures but come with the downside of being able to be consumed by flames burning all your items along with it. This is due to their easy early game obtainability. However, you can still use a wood crate and protect your items using one of two methods.
 1. Craft and use Crimson and/or Warped crates. These are immune to burning just like their other vanilla counterparts.
 2. Upgrade your crate to include Fireproofing. This will not only make your crate immune to spreading fire but also provide the item with lava immunity.
 
