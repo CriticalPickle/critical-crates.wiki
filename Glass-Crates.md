@@ -25,6 +25,10 @@ Universal dying is also a feature. Simply right click any glass crate with _**an
 
 _**Note:**_ I am looking into the storage of glass blocks, as I realize this method makes it so you can't store glass blocks in a crate if you are holding them and didn't want to make a glass crate.
 
+Dyed colors can also be removed from the crate by right clicking with _**a soap item**_! Supplementaries soap will also work. Here is the current shapeless recipe for soap:
+
+<img width="496" height="248" alt="Soap" src="https://github.com/user-attachments/assets/8ec03e89-1eb7-4b50-984a-49c8a3bc5437" />
+
 ## Features
 Glass crates all also include the standard 27-slot inventory, upgradeability, and directional textures but display the item placed in the top left, or the first slot, of the inventory as if it is inside the crate. Simply add any item to that slot in the crate's inventory and watch it spin.
 
