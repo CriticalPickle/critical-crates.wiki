@@ -1,9 +1,10 @@
 ## Number of Variations
-There are currently 4 upgrades available to craft and use in this mod:
+There are currently 5 upgrades available to craft and use in this mod:
 1. Obsidian Reinforcement
 2. Lamp Simulator
 3. Fireproofing
 4. Slimy Framing
+5. Iron Supports
 
 ## Recipes
 Each recipe requires the pliers item to be crafted. However, the pliers recipe is not too bad:
