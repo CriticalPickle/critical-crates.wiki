@@ -34,7 +34,13 @@ After those are crafted, each shapeless recipe is as follows:
 
 **Slimy Framing**:
 
-![Slimy Framing recipes cycling gif](https://github.com/user-attachments/assets/fcced766-c255-45d3-9ec3-04d78a8d643e)
+![Slimy_Framing_new](https://github.com/user-attachments/assets/90b4c229-68fa-4079-bb62-64d3efcf16fe)
+
+--
+
+**Iron Supports**:
+
+![iron_supports](https://github.com/user-attachments/assets/2247d8fc-0495-4165-a228-6ca8c925c3ce)
 
 ## Features
 Pliers are used to remove upgrades as well by right clicking on a crate. However, this can also be disabled in the configs for more of a challenge.
@@ -69,3 +75,8 @@ Slimy Framing
 - Bounces any creature that lands onto the block back into the air, similar to slime blocks
 - Shifting will remove any bouncing when landing onto a crate
 - Any creature attempting to walk on these crates will be slowed
+
+--
+
+Iron Supports
+- Adds three extra inventory rows to the crate making the storage space the same as a double chest
