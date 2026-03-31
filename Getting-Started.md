@@ -5,7 +5,7 @@ To get started with the critical crates mod, first craft a [crate of Wood type](
 2. Craft a set of pliers.
 3. Craft whatever foundation you would like.
 4. Right click on the wood crate from step 1 with the foundation from step 3.
-5. Add whatever upgrades you would like to the crate.
+5. Add whatever upgrades you would like the crate by also right clicking with chosen upgrade.
 
 It's that simple!
 
