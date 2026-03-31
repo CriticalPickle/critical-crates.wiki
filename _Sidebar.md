@@ -10,3 +10,5 @@
 ***
 
 ⚙️ [Technical Docs](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation)
+
+--
