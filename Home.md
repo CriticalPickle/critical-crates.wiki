@@ -1,6 +1,6 @@
 Welcome to the Critical Crates mod wiki! This is the official spot for all information about your new storage solution. 
 
-To get started, please first visit the [Foundations](https://github.com/CriticalPickle/critical-crates/wiki/Foundations) page.
+Please visit [Getting Started](https://github.com/CriticalPickle/critical-crates/wiki/Getting-Started), if you are new to the mod and unsure how to start.
 
 _Please note that this wiki will only reflect the latest mod version, unless otherwise noted._
 
