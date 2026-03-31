@@ -9,4 +9,4 @@ Iron crates all include upgradeability and directional textures similar to the o
 
 <img width="850" height="447" alt="iron_crate_inventory" src="https://github.com/user-attachments/assets/3e41202f-120e-49bf-8748-285a3f0d831e" />
 
-Iron crates are also extremely strong having both fire resistance and being more resistant than wood or glass crates by having an explosion resistance of 6 instead of 2.5.
+Iron crates are also extremely strong having both fire resistance and an explosion resistance of over double base wood or glass crates.
