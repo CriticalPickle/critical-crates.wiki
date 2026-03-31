@@ -9,6 +9,6 @@ There are currently 3 foundation types available to craft and use in this mod:
 
 These all correspond to their relating crate types:
 1. [Wood Crates](https://github.com/CriticalPickle/critical-crates/wiki/Wood-Crates)
-2. [Glass Crates](https://github.com/CriticalPickle/critical-crates/wiki/Wood-Crates)
+2. [Glass Crates](https://github.com/CriticalPickle/critical-crates/wiki/Glass-Crates)
 3. [Iron Crates](https://github.com/CriticalPickle/critical-crates/wiki/Iron-Crates)
 
