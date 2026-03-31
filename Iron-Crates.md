@@ -5,12 +5,8 @@ Iron crates only have one actual variation, but technically most of the features
 Iron crates can be obtained by right clicking _**any crate**_ with an iron [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations).
 
 ## Features
-Glass crates all include the standard 27-slot inventory, upgradeability, and directional textures with the added feature of displaying the item placed in the top left, or the first slot, of the inventory as if it is inside the crate! Simply add any item to that slot in the crate's inventory and watch it spin.
+Glass crates all include upgradeability and directional textures similar to the other crates. However, their inventory size is double! This crate has a total of 54 slots meaning it can hold the equivalent of a double chest in one single block.
 
-<img width="566" height="378" alt="glass crate with oak crate inside" src="https://github.com/user-attachments/assets/d83d4b9a-62b9-4142-a0dd-e12e7dda8284" />
+<img width="1920" height="1009" alt="iron_crate_inventory" src="https://github.com/user-attachments/assets/3e41202f-120e-49bf-8748-285a3f0d831e" />
 
-Universal dying is also a feature for glass crates! Simply right click any glass crate with _**any differently colored dye**_ and your glass crate will seamlessly change while keeping your applied upgrade and all your stored items.
-
-Dyed colors can also be removed from the crate by right clicking with _**a soap item**_! Supplementaries soap will also work. Here is the current shapeless recipe for soap:
-
-<img width="496" height="248" alt="Soap" src="https://github.com/user-attachments/assets/8ec03e89-1eb7-4b50-984a-49c8a3bc5437" />
+Iron crates are also extremely strong having both fire resistance and being more resistant than wood or glass crates by having an explosion resistance of 6 instead of 2.5.
