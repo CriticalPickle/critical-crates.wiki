@@ -11,4 +11,4 @@ Current Pages:
 * [Iron Crates](https://github.com/CriticalPickle/critical-crates/wiki/Iron-Crates)
 * [Upgrades](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)
 
-If you would like to view documentation on the block, item, or data tags of crates, please visit the [technical documentation](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation) page.
+If you would like to view more info on the block, item, or data tags of crates, please visit the [technical documentation](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation) page.
