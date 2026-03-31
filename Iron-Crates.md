@@ -2,7 +2,7 @@
 Iron crates only have one actual variation, but technically most of the features relating to the iron crate can be applied to any crate of your choosing using the iron supports [upgrade](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)!
 
 ## Obtaining
-Glass crates can be obtained by right clicking _**any crate**_ with a glass [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations) of any color. Glass crates can also be changed to a different color if "glassChangeGlassCrate = true" in the config and a player right clicks a glass crate with a different color glass foundation.
+Iron crates can be obtained by right clicking _**any crate**_ with an iron [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations).
 
 ## Features
 Glass crates all include the standard 27-slot inventory, upgradeability, and directional textures with the added feature of displaying the item placed in the top left, or the first slot, of the inventory as if it is inside the crate! Simply add any item to that slot in the crate's inventory and watch it spin.
