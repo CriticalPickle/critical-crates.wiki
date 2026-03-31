@@ -44,7 +44,7 @@ After those are crafted, each shapeless recipe is as follows:
 ![Iron_Supports](https://github.com/user-attachments/assets/f975f7ea-3128-446a-99de-b1119e2f6f8d)
 
 ## Features
-Pliers are used to remove upgrades as well by right clicking on a crate. However, this can also be disabled in the configs for more of a challenge.
+Pliers are also used to remove upgrades by right clicking on a crate. However, this can also be disabled in the configs for more of a challenge.
 
 To add an upgrade, simply right click with the correct item in hand and watch as it is applied to any crate! However, choose carefully as _**you can only pick one**_.
 
