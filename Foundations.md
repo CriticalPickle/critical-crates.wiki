@@ -1,5 +1,5 @@
 ## Getting Started with Foundations
-Critical Crates currently offers a variety crate types to choose from (shown below). All of these crate types have features outlined by their respective pages. These crates are created by _**right clicking on an existing crate with a foundation**_ of your choosing. It's that simple!
+Critical Crates currently offers a variety crate types to choose from (shown below). All of these crate types have features outlined by their relating pages. These crates are created by _**right clicking on an existing crate with a foundation**_ of your choosing. It's that simple!
 
 ## Number of Variations
 There are currently 3 foundation types available to craft and use in this mod:
