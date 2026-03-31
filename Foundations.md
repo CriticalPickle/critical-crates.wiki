@@ -15,7 +15,7 @@ These all correspond to their relating crate types:
 ## Recipes
 Each foundation recipe requires the pliers item to be crafted. However, the pliers recipe is not too bad:
 
-![Pliers crafting recipes](https://github.com/user-attachments/assets/aadf0648-b0e3-471d-a10b-7481d2a2a872)
+![Pliers crafting recipes](https://github.com/user-attachments/assets/7fcd7474-2942-4ab9-9f6a-c9f193f0b9d8)
 
 ***
 
