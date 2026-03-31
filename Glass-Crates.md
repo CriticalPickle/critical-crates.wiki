@@ -19,7 +19,7 @@ There are currently 17 glass crates available to craft and use in this mod:
 17. Pink Stained
 
 ## Obtaining
-Glass crates can be obtained by right clicking _**any wood crate**_ with a glass [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations) of any color. Glass crates can also be changed in color if "glassChangeGlassCrate = true" in the config and a player right clicks a glass crate with a different color glass foundation.
+Glass crates can be obtained by right clicking _**any crate**_ with a glass [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations) of any color. Glass crates can also be changed in color if "glassChangeGlassCrate = true" in the config and a player right clicks a glass crate with a different color glass foundation.
 
 ## Features
 Glass crates all include the standard 27-slot inventory, upgradeability, and directional textures with the added feature of displaying the item placed in the top left, or the first slot, of the inventory as if it is inside the crate! Simply add any item to that slot in the crate's inventory and watch it spin.
