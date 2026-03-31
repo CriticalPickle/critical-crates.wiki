@@ -11,6 +11,4 @@ Current Pages:
 * [Iron Crates](https://github.com/CriticalPickle/critical-crates/wiki/Iron-Crates)
 * [Upgrades](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)
 
-<div align="center">
-Critical Crates attempts to add various data driven upgrades to storage blocks, while maintaining a comprehensive list of block and item tags. If you would like to view more info on the mod data, block, or item tags, please visit the <a href="https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation">technical documentation</a> page.
-</div>
+> Critical Crates attempts to add various data driven upgrades to storage blocks, while maintaining a comprehensive list of block and item tags. If you would like to view more info on the mod data, block, or item tags, please visit the [technical documentation](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation) page.
