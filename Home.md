@@ -1,4 +1,4 @@
-Welcome to the Critical Crates mod wiki! This is the official spot for all information about your new storage solution. 
+Welcome to the Critical Crates mod wiki! This is the official spot for all information about your new Minecraft storage solution. 
 
 Please visit [Getting Started](https://github.com/CriticalPickle/critical-crates/wiki/Getting-Started), if you are new to the mod and unsure how to start.
 
