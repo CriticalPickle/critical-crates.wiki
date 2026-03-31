@@ -72,7 +72,7 @@ Fireproofing
 --
 
 Slimy Framing
-- Makes the create instantly breakable using any tool, including the player's bare hands
+- Makes the crate instantly breakable using any tool, including the player's bare hands
 - Bounces any creature that lands onto the block back into the air, similar to slime blocks
 - Shifting will remove any bouncing when landing onto a crate
 - Any creature attempting to walk on these crates will be slowed
@@ -81,3 +81,4 @@ Slimy Framing
 
 Iron Supports
 - Adds three extra inventory rows to the crate making the storage space the same as a double chest
+- Makes the crate have over double the blast resistance of its base type
