@@ -9,6 +9,7 @@ To get started with the critical crates mod, first craft a [crate of Wood type](
 It's that simple!
 
 Current Pages:
+
 🏠 [Back to Home](https://github.com/CriticalPickle/critical-crates/wiki)
 * [Foundations](https://github.com/CriticalPickle/critical-crates/wiki/Foundations)
 * [Wood Crates](https://github.com/CriticalPickle/critical-crates/wiki/Wood-Crates)
