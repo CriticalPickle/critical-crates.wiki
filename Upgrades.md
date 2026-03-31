@@ -81,4 +81,4 @@ Slimy Framing
 
 Iron Supports
 - Adds three extra inventory rows to the crate making the storage space the same as a double chest
-- Makes the crate have over double the blast resistance of its base type
+- Makes the crate have around double the blast resistance of its base crate type
