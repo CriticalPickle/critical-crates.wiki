@@ -35,13 +35,13 @@ After those are crafted, each shapeless recipe is as follows:
 
 **Slimy Framing**:
 
-![Slimy_Framing_new](https://github.com/user-attachments/assets/90b4c229-68fa-4079-bb62-64d3efcf16fe)
+![Slimy_Framing](https://github.com/user-attachments/assets/9875500b-ebab-45a6-82f6-5fb8f56acb1c)
 
 --
 
 **Iron Supports**:
 
-![iron_supports](https://github.com/user-attachments/assets/2247d8fc-0495-4165-a228-6ca8c925c3ce)
+![Iron_Supports](https://github.com/user-attachments/assets/f975f7ea-3128-446a-99de-b1119e2f6f8d)
 
 ## Features
 Pliers are used to remove upgrades as well by right clicking on a crate. However, this can also be disabled in the configs for more of a challenge.
