@@ -1,4 +1,4 @@
-<br>🏠 [Home](https://github.com/CriticalPickle/critical-crates/wiki)
+🏠 [Home](https://github.com/CriticalPickle/critical-crates/wiki)
 
 ❓ [Getting Started](https://github.com/CriticalPickle/critical-crates/wiki/Getting-Started)
 ***
