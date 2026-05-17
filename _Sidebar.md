@@ -9,6 +9,4 @@
 - [Upgrades](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)
 ***
 
-⚙️ [Technical Docs](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation)
-
---
+⚙️ [Technical Docs](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation)<br><br>
