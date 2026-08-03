@@ -9,6 +9,7 @@ _Please note that this wiki will only reflect the latest mod version, unless oth
 * [Wood Crates](https://github.com/CriticalPickle/critical-crates/wiki/Wood-Crates)
 * [Glass Crates](https://github.com/CriticalPickle/critical-crates/wiki/Glass-Crates)
 * [Iron Crates](https://github.com/CriticalPickle/critical-crates/wiki/Iron-Crates)
+* [Dirt Crates](https://github.com/CriticalPickle/critical-crates/wiki/Dirt-Crates)
 * [Upgrades](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)
 
 --
