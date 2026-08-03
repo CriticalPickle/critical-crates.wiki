@@ -22,4 +22,5 @@ Current Pages:
 * [Iron Crates](https://github.com/CriticalPickle/critical-crates/wiki/Iron-Crates)
 * [Dirt Crates](https://github.com/CriticalPickle/critical-crates/wiki/Dirt-Crates)
 * [Upgrades](https://github.com/CriticalPickle/critical-crates/wiki/Upgrades)
+
 ⚙️ [Technical Docs](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation)
