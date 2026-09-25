@@ -1,5 +1,5 @@
 ## Number of Variations
-Dirt crates currently only have one version, but that version also contains a dry and moisturized variant.
+Dirt crates currently only have one type, but that type also contains a dry and moisturized variant.
 
 ## Obtaining
 Dirt crates can be obtained by right clicking _**any crate**_ with a dirt [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations).
