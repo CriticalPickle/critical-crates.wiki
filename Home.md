@@ -1,5 +1,7 @@
 ### Welcome to the Critical Crates mod wiki! This is the official spot for all information about your new Minecraft storage solution. 
 
+***
+
 Please visit [Getting Started](https://github.com/CriticalPickle/critical-crates/wiki/Getting-Started), if you are new to the mod and unsure how to start.
 
 _Please note that this wiki will only reflect the latest mod version, unless otherwise noted._
@@ -16,7 +18,14 @@ _Please note that this wiki will only reflect the latest mod version, unless oth
 
 Critical Crates attempts to add various data driven upgrades to storage blocks, while maintaining a comprehensive list of block and item tags. If you would like to view more info on the mod data, block, or item tags, please visit the [technical documentation](https://github.com/CriticalPickle/critical-crates/wiki/Technical-Documentation) page.
 
---
+***
+
+Links to Official Downloads:
+* [GitHub](https://github.com/CriticalPickle/critical-crates/releases)
+* [Modrinth](https://modrinth.com/mod/critical-crates)
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/critical-crates)
+
+***
 
 Other Minecraft Mods by CriticalPickle:
 * [Blocklets](https://github.com/CriticalPickle/blocklets/wiki)
