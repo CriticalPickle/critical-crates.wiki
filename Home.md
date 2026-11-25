@@ -20,7 +20,7 @@ Critical Crates attempts to add various data driven upgrades to storage blocks, 
 
 ***
 
-Links to Official Downloads:
+Links to Official Download Pages:
 * [GitHub](https://github.com/CriticalPickle/critical-crates/releases)
 * [Modrinth](https://modrinth.com/mod/critical-crates)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/critical-crates)
