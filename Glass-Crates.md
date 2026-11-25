@@ -28,7 +28,7 @@ Glass crates all include the standard 27-slot inventory, upgradeability, and dir
 
 --
 
-Universal dying is also a feature for glass crates! Simply right click any glass crate with _**any differently colored dye**_ and your glass crate will seamlessly change while keeping your applied upgrade and all your stored items.
+Universal dyeing is also a feature for glass crates! Simply right click any glass crate with _**any differently colored dye**_ and your glass crate will seamlessly change while keeping your applied upgrade and all your stored items.
 
 Dyed colors can also be removed from the crate by right clicking with _**a soap item**_! Supplementaries soap will also work. Here is the current shapeless recipe for soap:
 
