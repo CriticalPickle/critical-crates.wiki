@@ -22,7 +22,7 @@ There are currently 17 glass crates available to craft and use in this mod:
 17. Pink Stained
 
 ## Features
-### Storage
+### Storage with Display
 Glass crates all include the standard 27-slot inventory, upgradeability, and directional textures with the added feature of displaying the item placed in the top left, or the first slot, of the inventory as if it is inside the crate! Simply add any item to that slot in the crate's inventory and watch it spin.
 
 <img width="566" height="378" alt="glass crate with oak crate inside" src="https://github.com/user-attachments/assets/d83d4b9a-62b9-4142-a0dd-e12e7dda8284" />
