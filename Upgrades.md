@@ -6,7 +6,7 @@ There are currently 5 upgrades available to craft and use in this mod:
 4. Slimy Framing
 5. Iron Supports
 
-## Recipes
+## Obtaining
 Each upgrade recipe requires the pliers item to be crafted. However, the pliers recipe is not too bad:
 
 ![Pliers crafting recipes](https://github.com/user-attachments/assets/7fcd7474-2942-4ab9-9f6a-c9f193f0b9d8)
