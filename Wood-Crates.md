@@ -22,7 +22,7 @@ There are currently 11 wood crates available to craft and use in this mod:
 11. Warped
 
 ## Features
-### Storage
+### Burnable Storage
 Wood crates all include the standard 27-slot inventory, upgradeability, and directional textures but come with the downside of being able to be consumed by flames burning all your items along with it. This is due to their easy early game obtainability. However, you can still use a wood crate and protect your items using one of two methods.
 1. Craft and use Crimson and/or Warped crates. These are immune to burning just like their other vanilla counterparts.
 2. Upgrade your crate to include Fireproofing. This will not only make your crate immune to spreading fire but also provide the item with lava immunity.
