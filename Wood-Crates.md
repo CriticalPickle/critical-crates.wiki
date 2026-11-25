@@ -1,3 +1,12 @@
+## Obtaining
+### Recipes
+Each one has a very cheap and simple crafting recipe designed for early game:
+
+![Looping gif of all wood crate recipes](https://github.com/user-attachments/assets/6c82c6a4-c4ea-4444-ba97-e39409546b88)
+
+### Foundations
+Wood crates can also be obtained by right clicking _**any crate**_ with a wood [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations) of any wood type. Wood crates can also be changed to a different wood type if "woodChangeWoodCrate = true" in the config and a player right clicks a wood crate with a different wood foundation.
+
 ## Number of Variations
 There are currently 11 wood crates available to craft and use in this mod:
 1. Oak
@@ -11,15 +20,6 @@ There are currently 11 wood crates available to craft and use in this mod:
 9. Bamboo
 10. Crimson
 11. Warped
-
-## Recipes
-Each one has a very cheap and simple crafting recipe designed for early game:
-
-![Looping gif of all wood crate recipes](https://github.com/user-attachments/assets/6c82c6a4-c4ea-4444-ba97-e39409546b88)
-
-## Other Ways to Obtain
-
-Wood crates can also be obtained by right clicking _**any crate**_ with a wood [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations) of any wood type. Wood crates can also be changed to a different wood type if "woodChangeWoodCrate = true" in the config and a player right clicks a wood crate with a different wood foundation.
 
 ## Features
 Wood crates all include the standard 27-slot inventory, upgradeability, and directional textures but come with the downside of being able to be consumed by flames burning all your items along with it. This is due to their easy early game obtainability. However, you can still use a wood crate and protect your items using one of two methods.
