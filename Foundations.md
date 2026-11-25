@@ -14,7 +14,7 @@ These all correspond to their relating crate types:
 3. [Iron Crates](https://github.com/CriticalPickle/critical-crates/wiki/Iron-Crates)
 4. [Dirt Crates](https://github.com/CriticalPickle/critical-crates/wiki/Dirt-Crates)
 
-## Recipes
+## Obtaining
 Each foundation recipe requires the pliers item to be crafted. However, the pliers recipe is not too bad:
 
 ![Pliers crafting recipes](https://github.com/user-attachments/assets/7fcd7474-2942-4ab9-9f6a-c9f193f0b9d8)
