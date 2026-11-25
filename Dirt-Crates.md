@@ -1,8 +1,8 @@
-## Number of Variations
-Dirt crates currently only have one type, but that type also contains a dry and moisturized variant.
-
 ## Obtaining
 Dirt crates can be obtained by right clicking _**any crate**_ with a dirt [foundation](https://github.com/CriticalPickle/critical-crates/wiki/Foundations).
+
+## Number of Variations
+Dirt crates currently only have one type, but that type also contains a dry and moisturized variant.
 
 ## Features
 Dirt crates include the standard upgradeability and directional textures similar to the other crates. However, they also provide users with the ability to plant any crops on top of them and two different block states of dry or moisturized. Overall, dirt crates can be best thought of as full block versions of farmland, which allow for storage.
