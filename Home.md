@@ -18,4 +18,5 @@ Critical Crates attempts to add various data driven upgrades to storage blocks, 
 
 --
 
-[Other Minecraft Mods by CriticalPickle](https://github.com/stars/CriticalPickle/lists/minecraft-mods)
+Other Minecraft Mods by CriticalPickle:
+* [Blocklets](https://github.com/CriticalPickle/blocklets/wiki)
